@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Christmas Surprise</title>
+<meta name="claude:search" content="An animated Christmas love greeting card. Open a gift box, read sweet letters, decorate a tree, catch hearts and answer a playful love question. Pink, snowy and cute, with a jingle.">
+<link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffe3ee;--card:#fff;--ink:#4a1942;--pink:#e8387a;--mint:#2f9e79;--gold:#ffc43d;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#2a1037;--card:#45204f;--ink:#ffeaf4;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#2a1037;--card:#45204f;--ink:#ffeaf4;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 1.05rem/1.7 Nunito,sans-serif;text-align:center;overflow-x:hidden}
+main{max-width:34rem;margin:auto;padding:2rem 1rem 4rem}
+h1,h2{font-family:Chewy,cursive;font-weight:400;line-height:1.15;margin:.4em 0}
+h1{font-size:clamp(2.4rem,11vw,3.8rem);color:var(--pink)}h2{font-size:2rem}
+section{margin-top:3.5rem}
+button{font:800 1rem Nunito,sans-serif;border:0;border-radius:99px;padding:.8rem 1.5rem;background:var(--pink);color:#fff;cursor:pointer;margin:.3rem}
+button:focus-visible{outline:4px solid var(--gold)}
+.bunny{font-size:5rem;display:inline-block;animation:hop 1.4s infinite}
+@keyframes hop{50%{transform:translateY(-16px) rotate(6deg)}}
+#gift{background:none;font-size:8rem;padding:0;animation:shake 1.6s infinite}
+@keyframes shake{10%,30%{transform:rotate(-9deg)}20%,40%{transform:rotate(9deg)}50%{transform:none}}
+#inside[hidden]{display:none}
+#name{display:block;font:2rem Chewy,cursive;color:var(--mint);min-height:1.7em}
+.card{background:var(--card);border:4px dashed var(--pink);border-radius:2rem;padding:1.4rem}
+.reasons button{background:var(--card);color:var(--ink);border:3px solid var(--mint);width:8.5rem;height:8.5rem;border-radius:1.5rem;vertical-align:top;font-size:.95rem;padding:.5rem}
+.fall{position:fixed;top:-2rem;pointer-events:none;animation:fall linear forwards;z-index:9}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.fall{display:none}}
+nav button{padding:.5rem .9rem;font-size:.9rem}nav button[aria-current]{background:var(--mint)}
+.page[hidden]{display:none}
+details{margin:.8rem 0;cursor:pointer}summary{font-weight:800}
+#tree{font-size:2rem;line-height:1.5;min-height:15rem}
+#arena{position:relative;height:20rem;overflow:hidden;padding:0}#arena button{position:absolute;background:none;font-size:2.4rem;padding:0;margin:0}
+</style></head><body>
+<main>
+<nav><button data-p="home">🎁 Surprise</button><button data-p="open-when">💌 Open when</button><button data-p="tree">🎄 Our tree</button><button data-p="game">💘 Game</button></nav>
+<div class="page" id="p-home">
+<div class="bunny">🐰🎀</div>
+<h1>Merry Christmas, my lil softie</h1>
+<p>Santa left something here only for you. Tap it, bachaa 👇</p>
+<button id="gift" aria-label="Open your gift">🎁</button>
+
+<div id="inside" hidden>
+<span id="name" aria-live="polite">bacha 💗</span>
+
+<section class="card">
+<h2>A letter for meri pyari bachi</h2>
+<p>My bachuu,<br>everyone is looking for Christmas lights today, but I already found my favourite glow. It’s the way you smile when you’re trying not to. 🙈</p>
+<p>You are my warm blanket, my last piece of chocolate, my favourite notification. When you act angry, you look like a tiny marshmallow with opinions. When you laugh, my whole day forgets its problems.</p>
+<p>I don’t need anything from Santa this year. He already gave me a buggu to annoy, protect, feed and love a little more every day.</p>
+<p><b>Merry 25th December, my kuchupuchu. You’re my best gift. 💝</b></p>
+</section>
+
+<section class="reasons">
+<h2>Tap for little secrets</h2>
+<button data-s="Your smile is my charger 🔋">🎄</button><button data-s="Your nakhre are cute. All of them 😌">⭐</button><button data-s="Your voice feels like home 🏡">🍪</button><button data-s="I still get butterflies 🦋">🦌</button>
+</section>
+
+<section>
+<h2>Your Christmas coupons</h2>
+<p class="card">🍫 One chocolate treat<br>🤗 Unlimited tight hugs<br>👂 One full rant, no interrupting<br>👑 You win the next argument</p>
+</section>
+
+<section>
+<h2 id="q">Do you love me, dolo? 🥺</h2>
+<button id="yes">Yes 💖</button><button id="no">No 🙄</button>
+</section>
+</div>
+</div>
+<div class="page" id="p-open-when" hidden>
+<h1>Open when…</h1>
+<details class="card"><summary>you miss me 🥺</summary>Close your eyes, bachuu. I’m giving you the longest, squishiest hug. Now call me.</details>
+<details class="card"><summary>you’re angry at me 😤</summary>Okay, I’m sorry. You can scold me fully, and I’ll bring chocolate while you do it.</details>
+<details class="card"><summary>you’re sad 🌧️</summary>You don’t have to smile for me. Tell me everything, buggu. I’m on your side.</details>
+<details class="card"><summary>you can’t sleep 🌙</summary>Hug your pillow and pretend it’s me, only quieter. Sweet dreams, dolo.</details>
+<details class="card"><summary>you feel not pretty 🪞</summary>Wrong. Completely wrong. My kuchupuchu is adorable even with messy hair and sleepy eyes.</details>
+</div>
+<div class="page" id="p-tree" hidden>
+<h1>Decorate our tree</h1>
+<p>Tap the button to hang a little love on it.</p>
+<div id="tree" class="card"></div>
+<button id="hang">Hang one ✨</button>
+</div>
+<div class="page" id="p-game" hidden>
+<h1>Catch my hearts</h1>
+<p id="score">Catch 10 hearts to unlock a message 💘</p>
+<div id="arena" class="card"><button id="heart" aria-label="Catch heart" style="left:40%;top:40%">💖</button></div>
+</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function drop(list,n){for(let i=0;i<n;i++){const s=document.createElement('span');s.className='fall';s.textContent=list[i%list.length];s.style.cssText=`left:${Math.random()*96}vw;font-size:${1+Math.random()}rem;animation-duration:${3+Math.random()*4}s`;document.body.append(s);s.onanimationend=()=>s.remove()}}
+setInterval(()=>drop(['❄️','🤍','✨'],1),400);
+function jingle(){try{const a=new (window.AudioContext||window.webkitAudioContext)();const E=659,G=784,C=523,D=587;[E,E,E,0,E,E,E,0,E,G,C,D,E].forEach((f,i)=>{if(!f)return;const o=a.createOscillator(),g=a.createGain(),t=a.currentTime+i*.28;o.frequency.value=f;g.gain.setValueAtTime(.15,t);g.gain.exponentialRampToValueAtTime(.001,t+.26);o.connect(g).connect(a.destination);o.start(t);o.stop(t+.27)})}catch(e){}}
+$('gift').onclick=()=>{$('inside').hidden=false;$('gift').textContent='🧸';drop(['💖','🎀','🌸','🍬'],50);jingle();$('name').scrollIntoView({behavior:'smooth'})};
+const names=['bacha','bachuu','buggu','meri pyari bachi','dolo','kuchupuchu','lil softie'];let k=0;
+setInterval(()=>$('name').textContent=names[++k%names.length]+' 💗',1500);
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{b.textContent=b.dataset.s;drop(['💗'],8)});
+let size=1;
+$('no').onclick=()=>{size+=.25;$('yes').style.fontSize=size+'rem';$('no').textContent=['Sure? 🥺','Think again 😤','Galat button! 🙈','Okay, press Yes 💕'][Math.min(3,Math.round((size-1)*4)-1)];if(size>2)$('no').hidden=true};
+$('yes').onclick=()=>{$('q').textContent='Yayyy! I love you more, buggu 😘';$('no').hidden=true;drop(['💖','💋','🥰','🎉'],80)};
+function show(){const all=['home','open-when','tree','game'];const p=all.includes(location.hash.slice(1))?location.hash.slice(1):'home';all.forEach(x=>$('p-'+x).hidden=x!==p);document.querySelectorAll('[data-p]').forEach(b=>b.dataset.p===p?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'))}
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{location.hash=b.dataset.p;show()});
+onhashchange=show;show();
+let hung=0;
+function tree(){const d=['🎀','💖','⭐','🍬','🔔','🧸'];let left=hung,h='<div>'+(hung>=15?'🌟':'✨')+'</div>';for(let r=1;r<=5;r++){h+='<div>';for(let c=0;c<r;c++)h+=left-->0?d[(r+c)%d.length]:'🌲';h+='</div>'}$('tree').innerHTML=h+'🪵'+(hung>=15?'<p>Our tree is perfect, just like you 💗</p>':'')}
+$('hang').onclick=()=>{if(hung<15){hung++;tree();if(hung===15)drop(['✨','💖'],40)}};tree();
+let got=0;
+$('heart').onclick=e=>{got++;e.target.style.left=Math.random()*80+'%';e.target.style.top=Math.random()*80+'%';$('score').textContent=got<10?got+' of 10 caught 💘':'You caught all my hearts. Actually, you had mine already, lil softie 🥰';if(got===10)drop(['💖','🎉','🌸'],60)};
+</script>
+</body></html>
